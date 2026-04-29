@@ -1,0 +1,75 @@
+body{
+    background-color: #E2E8F0;
+}
+.padre{
+    background-color: #FFFFFF;
+    padding: 5px;
+    margin: 5px;
+}
+header{
+    width: 100%;
+    background-color: #0F172A;
+    margin: 5px
+}
+.logo{
+    background-color: antiquewhite;
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+}
+.titulo{
+    background-color: #0F172A;
+    width: 100%;
+    height: 50px;
+    color: #F8FAFC;
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 5px;
+    text-decoration: solid;
+    margin: 5px;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    background-color: #1E293B;
+    margin: 5px;
+}
+.caja{
+    background-color: #334155;
+    width: 100px;
+    height: 35px;
+    border: 2px;
+    border-style: outset;
+    border-radius: 10px;
+    border-color: #f8f8f8;
+    text-align: center;
+    margin: 5px;
+}
+section{
+    background-color: #F8FAFC;
+    margin: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+footer{
+    background-color: #F8FAFC;
+    margin: 5px;
+    padding: 5px;
+    width:100%;
+    height: 50px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: #F8FAFC;
+}
+a:hover{
+    color: #3B82F6;
+}
+table{
+    border-collapse: separate;
+    border-spacing: 20px 0;
+}
